@@ -42,7 +42,9 @@ from src.risk_detector import detect_risks
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-SAMPLE_FILE = PROJECT_ROOT / "data" / "sample_standard_financials.csv"
+import os
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+SAMPLE_FILE = os.path.join(BASE_DIR, "data", "sample_financials.csv")
 load_local_env(PROJECT_ROOT / ".env.local")
 
 API_PROFILES = {
