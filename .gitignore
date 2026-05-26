@@ -1,0 +1,14 @@
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+outputs/*.md
+outputs/*.pdf
+outputs/*.docx
+outputs/*.log
+outputs/*.txt
+outputs/*.png
+outputs/proposal_render/
+tools/

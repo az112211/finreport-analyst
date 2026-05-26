@@ -1,0 +1,2 @@
+"""FinReport Analyst core package."""
+
